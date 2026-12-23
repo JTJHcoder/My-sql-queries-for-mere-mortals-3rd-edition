@@ -2,6 +2,9 @@
 
 Personal solutions for the training exercises in *SQL Queries for Mere Mortals* by John Viescas and Michael Hernandez.
 
+Author Resources can be accessed via http://www.informit.com/title/9780321992475
+
+
 ## Book Outline & Progress
 
 ### Part II: SQL Basics
