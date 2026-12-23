@@ -1,6 +1,6 @@
 # SQL Queries for Mere Mortals (3rd Edition) — Exercise Solutions
 
-Personal solutions for the training exercises in *SQL Queries for Mere Mortals* by John Viescas and Michael Hernandez.
+Self-Study for the training exercises in *SQL Queries for Mere Mortals* by John Viescas and Michael Hernandez. Refer to book solutions when stuck.
 
 Author Resources can be accessed via http://www.informit.com/title/9780321992475
 
